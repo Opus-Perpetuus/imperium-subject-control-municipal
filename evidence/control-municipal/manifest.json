@@ -1,0 +1,686 @@
+{
+  "id": "subject-control-municipal.manifest",
+  "ruta": "GET /manifest",
+  "esperado": "200, `technicalId` = `subject-control-municipal`",
+  "muta": "no",
+  "via": "núcleo /api/m (sesión interna semilla)",
+  "status": 200,
+  "ms": 3,
+  "body": {
+    "id": "SUBJECT-control-municipal",
+    "technicalId": "subject-control-municipal",
+    "name": "Control municipal",
+    "version": "0.4.10",
+    "image": "ghcr.io/opus-perpetuus/subject-control-municipal:0.4.10",
+    "compat": {
+      "nox": ">=0.5.0",
+      "kit": "^0.5.0"
+    },
+    "api": {
+      "basePath": "/",
+      "port": 3000,
+      "healthPath": "/health"
+    },
+    "permissions": [
+      {
+        "id": "subject.control-municipal.agua.read",
+        "label": "Ver Parámetros"
+      },
+      {
+        "id": "subject.control-municipal.agua.write",
+        "label": "Editar Parámetros"
+      },
+      {
+        "id": "subject.control-municipal.agua-reportes.read",
+        "label": "Ver Reportes"
+      },
+      {
+        "id": "subject.control-municipal.agua-reportes.write",
+        "label": "Editar Reportes"
+      },
+      {
+        "id": "subject.control-municipal.agua-sync.read",
+        "label": "Ver Sincronización"
+      },
+      {
+        "id": "subject.control-municipal.agua-sync.write",
+        "label": "Editar Sincronización"
+      },
+      {
+        "id": "subject.control-municipal.lectura-campo.read",
+        "label": "Ver Captura de campo"
+      },
+      {
+        "id": "subject.control-municipal.lectura-campo.write",
+        "label": "Editar Captura de campo"
+      },
+      {
+        "id": "subject.control-municipal.lecturista.read",
+        "label": "Ver Lecturistas"
+      },
+      {
+        "id": "subject.control-municipal.lecturista.write",
+        "label": "Editar Lecturistas"
+      },
+      {
+        "id": "subject.control-municipal.impedimento.read",
+        "label": "Ver Impedimentos"
+      },
+      {
+        "id": "subject.control-municipal.impedimento.write",
+        "label": "Editar Impedimentos"
+      },
+      {
+        "id": "subject.control-municipal.periodo.read",
+        "label": "Ver Periodos"
+      },
+      {
+        "id": "subject.control-municipal.periodo.write",
+        "label": "Editar Periodos"
+      },
+      {
+        "id": "subject.control-municipal.incidencia.read",
+        "label": "Ver Incidencias"
+      },
+      {
+        "id": "subject.control-municipal.incidencia.write",
+        "label": "Editar Incidencias"
+      },
+      {
+        "id": "subject.control-municipal.lectura.read",
+        "label": "Ver Lecturas"
+      },
+      {
+        "id": "subject.control-municipal.lectura.write",
+        "label": "Editar Lecturas"
+      },
+      {
+        "id": "subject.control-municipal.tarifa.read",
+        "label": "Ver Tarifas"
+      },
+      {
+        "id": "subject.control-municipal.tarifa.write",
+        "label": "Editar Tarifas"
+      },
+      {
+        "id": "subject.control-municipal.contrato.read",
+        "label": "Ver Contratos"
+      },
+      {
+        "id": "subject.control-municipal.contrato.write",
+        "label": "Editar Contratos"
+      },
+      {
+        "id": "subject.control-municipal.ruta.read",
+        "label": "Ver Rutas"
+      },
+      {
+        "id": "subject.control-municipal.ruta.write",
+        "label": "Editar Rutas"
+      },
+      {
+        "id": "subject.control-municipal.cuadrillas.read",
+        "label": "Ver Cuadrillas"
+      },
+      {
+        "id": "subject.control-municipal.cuadrillas.write",
+        "label": "Editar Cuadrillas"
+      },
+      {
+        "id": "subject.control-municipal.citizen-report.read",
+        "label": "Ver Reportes"
+      },
+      {
+        "id": "subject.control-municipal.citizen-report.write",
+        "label": "Editar Reportes"
+      },
+      {
+        "id": "subject.control-municipal.citizen-report-reporting-medium.read",
+        "label": "Ver Medio de reporte"
+      },
+      {
+        "id": "subject.control-municipal.citizen-report-reporting-medium.write",
+        "label": "Editar Medio de reporte"
+      },
+      {
+        "id": "subject.control-municipal.citizen-report-problem.read",
+        "label": "Ver Tipo de problema"
+      },
+      {
+        "id": "subject.control-municipal.citizen-report-problem.write",
+        "label": "Editar Tipo de problema"
+      },
+      {
+        "id": "subject.control-municipal.municipality.read",
+        "label": "Ver Municipios"
+      },
+      {
+        "id": "subject.control-municipal.municipality.write",
+        "label": "Editar Municipios"
+      },
+      {
+        "id": "subject.control-municipal.boroughs.read",
+        "label": "Ver Delegaciones"
+      },
+      {
+        "id": "subject.control-municipal.boroughs.write",
+        "label": "Editar Delegaciones"
+      },
+      {
+        "id": "subject.control-municipal.states.read",
+        "label": "Ver Estados"
+      },
+      {
+        "id": "subject.control-municipal.states.write",
+        "label": "Editar Estados"
+      },
+      {
+        "id": "subject.control-municipal.violation.read",
+        "label": "Ver Infracciones"
+      },
+      {
+        "id": "subject.control-municipal.violation.write",
+        "label": "Editar Infracciones"
+      },
+      {
+        "id": "subject.control-municipal.violation-user-id-type.read",
+        "label": "Ver Identificaciones válidas"
+      },
+      {
+        "id": "subject.control-municipal.violation-user-id-type.write",
+        "label": "Editar Identificaciones válidas"
+      },
+      {
+        "id": "subject.control-municipal.violation-vehicle-brand.read",
+        "label": "Ver Marcas de vehículos"
+      },
+      {
+        "id": "subject.control-municipal.violation-vehicle-brand.write",
+        "label": "Editar Marcas de vehículos"
+      },
+      {
+        "id": "subject.control-municipal.violation-mobility-law.read",
+        "label": "Ver Reglamento de Movilidad"
+      },
+      {
+        "id": "subject.control-municipal.violation-mobility-law.write",
+        "label": "Editar Reglamento de Movilidad"
+      },
+      {
+        "id": "subject.control-municipal.violation-vehicle-type.read",
+        "label": "Ver Tipos de vehículo"
+      },
+      {
+        "id": "subject.control-municipal.violation-vehicle-type.write",
+        "label": "Editar Tipos de vehículo"
+      },
+      {
+        "id": "subject.control-municipal.violation-payment-method.read",
+        "label": "Ver Métodos de pago"
+      },
+      {
+        "id": "subject.control-municipal.violation-payment-method.write",
+        "label": "Editar Métodos de pago"
+      }
+    ],
+    "menu": [
+      {
+        "id": "control-municipal.root",
+        "label": "Control municipal",
+        "order": 0,
+        "children": [
+          {
+            "id": "control-municipal.folder.citizen-report-menu-root",
+            "label": "Reporte ciudadano",
+            "order": 0,
+            "children": [
+              {
+                "id": "control-municipal.citizen-report",
+                "label": "Reportes",
+                "pageId": "control-municipal.citizen-report",
+                "order": 0,
+                "path": "citizen-report",
+                "permission": "subject.control-municipal.citizen-report.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.citizen-report-reporting-medium",
+                "label": "Medio de reporte",
+                "pageId": "control-municipal.citizen-report-reporting-medium",
+                "order": 0,
+                "path": "citizen-report-reporting-medium",
+                "permission": "subject.control-municipal.citizen-report-reporting-medium.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.citizen-report-problem",
+                "label": "Tipo de problema",
+                "pageId": "control-municipal.citizen-report-problem",
+                "order": 0,
+                "path": "citizen-report-problem",
+                "permission": "subject.control-municipal.citizen-report-problem.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.cuadrillas",
+                "label": "Cuadrillas",
+                "pageId": "control-municipal.cuadrillas",
+                "order": 20,
+                "path": "cuadrillas",
+                "permission": "subject.control-municipal.cuadrillas.read",
+                "icon": "document"
+              }
+            ]
+          },
+          {
+            "id": "control-municipal.folder.violation-menu-management-root",
+            "label": "Infracciones",
+            "order": 0,
+            "children": [
+              {
+                "id": "control-municipal.municipality",
+                "label": "Municipios",
+                "pageId": "control-municipal.municipality",
+                "order": 0,
+                "path": "municipality",
+                "permission": "subject.control-municipal.municipality.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.boroughs",
+                "label": "Delegaciones",
+                "pageId": "control-municipal.boroughs",
+                "order": 0,
+                "path": "boroughs",
+                "permission": "subject.control-municipal.boroughs.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.states",
+                "label": "Estados",
+                "pageId": "control-municipal.states",
+                "order": 0,
+                "path": "states",
+                "permission": "subject.control-municipal.states.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.violation",
+                "label": "Infracciones",
+                "pageId": "control-municipal.violation",
+                "order": 0,
+                "path": "violation",
+                "permission": "subject.control-municipal.violation.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.violation-user-id-type",
+                "label": "Identificaciones válidas",
+                "pageId": "control-municipal.violation-user-id-type",
+                "order": 0,
+                "path": "violation-user-id-type",
+                "permission": "subject.control-municipal.violation-user-id-type.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.violation-vehicle-brand",
+                "label": "Marcas de vehículos",
+                "pageId": "control-municipal.violation-vehicle-brand",
+                "order": 0,
+                "path": "violation-vehicle-brand",
+                "permission": "subject.control-municipal.violation-vehicle-brand.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.violation-mobility-law",
+                "label": "Reglamento de Movilidad",
+                "pageId": "control-municipal.violation-mobility-law",
+                "order": 0,
+                "path": "violation-mobility-law",
+                "permission": "subject.control-municipal.violation-mobility-law.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.violation-vehicle-type",
+                "label": "Tipos de vehículo",
+                "pageId": "control-municipal.violation-vehicle-type",
+                "order": 0,
+                "path": "violation-vehicle-type",
+                "permission": "subject.control-municipal.violation-vehicle-type.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.violation-payment-method",
+                "label": "Métodos de pago",
+                "pageId": "control-municipal.violation-payment-method",
+                "order": 0,
+                "path": "violation-payment-method",
+                "permission": "subject.control-municipal.violation-payment-method.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.violation-offender-guarantee",
+                "label": "Garantías del infractor",
+                "pageId": "control-municipal.violation-offender-guarantee",
+                "order": 0,
+                "path": "violation-offender-guarantee",
+                "permission": "subject.control-municipal.violation-offender-guarantee.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.violation-city-zone",
+                "label": "Zonas de Ciudad",
+                "pageId": "control-municipal.violation-city-zone",
+                "order": 0,
+                "path": "violation-city-zone",
+                "permission": "subject.control-municipal.violation-city-zone.read",
+                "icon": "document"
+              }
+            ]
+          },
+          {
+            "id": "control-municipal.folder.agua-menu-root",
+            "label": "Agua potable",
+            "order": 1,
+            "children": [
+              {
+                "id": "control-municipal.ruta",
+                "label": "Rutas",
+                "pageId": "control-municipal.ruta",
+                "order": 1,
+                "path": "ruta",
+                "permission": "subject.control-municipal.ruta.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.contrato",
+                "label": "Contratos",
+                "pageId": "control-municipal.contrato",
+                "order": 2,
+                "path": "contrato",
+                "permission": "subject.control-municipal.contrato.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.lecturista",
+                "label": "Lecturistas",
+                "pageId": "control-municipal.lecturista",
+                "order": 3,
+                "path": "lecturista",
+                "permission": "subject.control-municipal.lecturista.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.tarifa",
+                "label": "Tarifas",
+                "pageId": "control-municipal.tarifa",
+                "order": 4,
+                "path": "tarifa",
+                "permission": "subject.control-municipal.tarifa.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.impedimento",
+                "label": "Impedimentos",
+                "pageId": "control-municipal.impedimento",
+                "order": 5,
+                "path": "impedimento",
+                "permission": "subject.control-municipal.impedimento.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.incidencia",
+                "label": "Incidencias",
+                "pageId": "control-municipal.incidencia",
+                "order": 6,
+                "path": "incidencia",
+                "permission": "subject.control-municipal.incidencia.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.lectura-campo",
+                "label": "Captura de campo",
+                "pageId": "control-municipal.lectura-campo",
+                "order": 7,
+                "path": "lectura-campo",
+                "permission": "subject.control-municipal.lectura-campo.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.periodo",
+                "label": "Periodos",
+                "pageId": "control-municipal.periodo",
+                "order": 7,
+                "path": "periodo",
+                "permission": "subject.control-municipal.periodo.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.lectura",
+                "label": "Lecturas",
+                "pageId": "control-municipal.lectura",
+                "order": 8,
+                "path": "lectura",
+                "permission": "subject.control-municipal.lectura.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.agua-reportes",
+                "label": "Reportes",
+                "pageId": "control-municipal.agua-reportes",
+                "order": 9,
+                "path": "agua-reportes",
+                "permission": "subject.control-municipal.agua-reportes.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.agua-sync",
+                "label": "Sincronización",
+                "pageId": "control-municipal.agua-sync",
+                "order": 10,
+                "path": "agua-sync",
+                "permission": "subject.control-municipal.agua-sync.read",
+                "icon": "document"
+              },
+              {
+                "id": "control-municipal.agua",
+                "label": "Parámetros",
+                "pageId": "control-municipal.agua",
+                "order": 99,
+                "path": "agua",
+                "permission": "subject.control-municipal.agua.read",
+                "icon": "document"
+              }
+            ]
+          },
+          {
+            "id": "control-municipal.cobranza",
+            "label": "Cobranza",
+            "pageId": "control-municipal.cobranza",
+            "order": 1,
+            "path": "cobranza",
+            "permission": "subject.control-municipal.cobranza.read",
+            "icon": "document"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "id": "control-municipal.agua",
+        "path": "agua",
+        "permission": "subject.control-municipal.agua.read"
+      },
+      {
+        "id": "control-municipal.agua-reportes",
+        "path": "agua-reportes",
+        "permission": "subject.control-municipal.agua-reportes.read"
+      },
+      {
+        "id": "control-municipal.agua-sync",
+        "path": "agua-sync",
+        "permission": "subject.control-municipal.agua-sync.read"
+      },
+      {
+        "id": "control-municipal.lectura-campo",
+        "path": "lectura-campo",
+        "permission": "subject.control-municipal.lectura-campo.read"
+      },
+      {
+        "id": "control-municipal.lecturista",
+        "path": "lecturista",
+        "permission": "subject.control-municipal.lecturista.read"
+      },
+      {
+        "id": "control-municipal.impedimento",
+        "path": "impedimento",
+        "permission": "subject.control-municipal.impedimento.read"
+      },
+      {
+        "id": "control-municipal.periodo",
+        "path": "periodo",
+        "permission": "subject.control-municipal.periodo.read"
+      },
+      {
+        "id": "control-municipal.incidencia",
+        "path": "incidencia",
+        "permission": "subject.control-municipal.incidencia.read"
+      },
+      {
+        "id": "control-municipal.lectura",
+        "path": "lectura",
+        "permission": "subject.control-municipal.lectura.read"
+      },
+      {
+        "id": "control-municipal.tarifa",
+        "path": "tarifa",
+        "permission": "subject.control-municipal.tarifa.read"
+      },
+      {
+        "id": "control-municipal.contrato",
+        "path": "contrato",
+        "permission": "subject.control-municipal.contrato.read"
+      },
+      {
+        "id": "control-municipal.ruta",
+        "path": "ruta",
+        "permission": "subject.control-municipal.ruta.read"
+      },
+      {
+        "id": "control-municipal.cuadrillas",
+        "path": "cuadrillas",
+        "permission": "subject.control-municipal.cuadrillas.read"
+      },
+      {
+        "id": "control-municipal.citizen-report",
+        "path": "citizen-report",
+        "permission": "subject.control-municipal.citizen-report.read"
+      },
+      {
+        "id": "control-municipal.citizen-report-reporting-medium",
+        "path": "citizen-report-reporting-medium",
+        "permission": "subject.control-municipal.citizen-report-reporting-medium.read"
+      },
+      {
+        "id": "control-municipal.citizen-report-problem",
+        "path": "citizen-report-problem",
+        "permission": "subject.control-municipal.citizen-report-problem.read"
+      },
+      {
+        "id": "control-municipal.municipality",
+        "path": "municipality",
+        "permission": "subject.control-municipal.municipality.read"
+      },
+      {
+        "id": "control-municipal.boroughs",
+        "path": "boroughs",
+        "permission": "subject.control-municipal.boroughs.read"
+      },
+      {
+        "id": "control-municipal.states",
+        "path": "states",
+        "permission": "subject.control-municipal.states.read"
+      },
+      {
+        "id": "control-municipal.violation",
+        "path": "violation",
+        "permission": "subject.control-municipal.violation.read"
+      },
+      {
+        "id": "control-municipal.violation-user-id-type",
+        "path": "violation-user-id-type",
+        "permission": "subject.control-municipal.violation-user-id-type.read"
+      },
+      {
+        "id": "control-municipal.violation-vehicle-brand",
+        "path": "violation-vehicle-brand",
+        "permission": "subject.control-municipal.violation-vehicle-brand.read"
+      },
+      {
+        "id": "control-municipal.violation-mobility-law",
+        "path": "violation-mobility-law",
+        "permission": "subject.control-municipal.violation-mobility-law.read"
+      },
+      {
+        "id": "control-municipal.violation-vehicle-type",
+        "path": "violation-vehicle-type",
+        "permission": "subject.control-municipal.violation-vehicle-type.read"
+      },
+      {
+        "id": "control-municipal.violation-payment-method",
+        "path": "violation-payment-method",
+        "permission": "subject.control-municipal.violation-payment-method.read"
+      },
+      {
+        "id": "control-municipal.violation-offender-guarantee",
+        "path": "violation-offender-guarantee",
+        "permission": "subject.control-municipal.violation-offender-guarantee.read"
+      },
+      {
+        "id": "control-municipal.violation-city-zone",
+        "path": "violation-city-zone",
+        "permission": "subject.control-municipal.violation-city-zone.read"
+      },
+      {
+        "id": "control-municipal.cobranza",
+        "path": "cobranza",
+        "permission": "subject.control-municipal.cobranza.read"
+      }
+    ],
+    "storage": {
+      "domain": "shared-nox-postgres",
+      "files": false
+    },
+    "resources": {
+      "agua": "agua",
+      "agua-reportes": "agua-reportes",
+      "agua-sync": "agua-sync",
+      "lectura-campo": "lectura-campo",
+      "lecturista": "lecturista",
+      "impedimento": "impedimento",
+      "periodo": "periodo",
+      "incidencia": "incidencia",
+      "lectura": "lectura",
+      "tarifa": "tarifa",
+      "contrato": "contrato",
+      "ruta": "ruta",
+      "cuadrillas": "cuadrillas",
+      "citizen-report": "citizen-report",
+      "citizen-report-reporting-medium": "citizen-report-reporting-medium",
+      "citizen-report-problem": "citizen-report-problem",
+      "municipality": "municipality",
+      "boroughs": "boroughs",
+      "states": "states",
+      "violation": "violation",
+      "violation-user-id-type": "violation-user-id-type",
+      "violation-vehicle-brand": "violation-vehicle-brand",
+      "violation-mobility-law": "violation-mobility-law",
+      "violation-vehicle-type": "violation-vehicle-type",
+      "violation-payment-method": "violation-payment-method",
+      "violation-offender-guarantee": "violation-offender-guarantee",
+      "violation-city-zone": "violation-city-zone",
+      "cobranza": "cobranza"
+    }
+  },
+  "sin_sesion_status": 401
+}

@@ -1,0 +1,10 @@
+{
+  "feature": "control-municipal",
+  "action": "Launch con bun run local del commit 9968b1d contra el núcleo del stack de pruebas (127.0.0.1:3191) en :3207; Doctor (GET /health y /manifest de la app); Drive de las filas de solo lectura del mapa de features/control-municipal.md; Cleanup con SIGTERM a dev-local",
+  "result": "Doctor pasa (health ok/ready, technicalId subject-control-municipal). subject-control-municipal.menu GET /menu vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401); subject-control-municipal.manifest GET /manifest vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401). Pasa.",
+  "artifacts": [
+    "evidence/control-municipal/doctor.json",
+    "evidence/control-municipal/menu.json",
+    "evidence/control-municipal/manifest.json"
+  ]
+}
