@@ -26,9 +26,9 @@ function seed(model_id: string, field_name: string, options: StatusOption[]): St
 
 /** Reportes ciudadanos: pendiente → en_proceso → terminado. */
 export const CITIZEN_REPORT_STATUS_OPTIONS: StatusOption[] = [
-  { value: "pendiente", label: "Pendiente", color: "#dc3545", icon: "fas fa-exclamation-circle" },
-  { value: "en_proceso", label: "En proceso", color: "#0d6efd", icon: "fas fa-gear" },
-  { value: "terminado", label: "Terminado", color: "#198754", icon: "fas fa-check" },
+  { value: "pendiente", label: "Pendiente", color: "#dc3545", icon: "exclamation-circle" },
+  { value: "en_proceso", label: "En proceso", color: "#0d6efd", icon: "gear" },
+  { value: "terminado", label: "Terminado", color: "#198754", icon: "check" },
 ];
 
 export const STATUS_OPTION_SEEDS: StatusOptionSeed[] = [
