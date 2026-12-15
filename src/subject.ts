@@ -29,10 +29,12 @@ import { violation_offender_guarantee_module } from "./modules/violation-offende
 import { violation_city_zone_module } from "./modules/violation-city-zone/violation-city-zone.routes.ts";
 import { cobranza_module } from "./modules/cobranza/cobranza.routes.ts";
 import { seed_demo } from "./seed.ts";
+import { CORONIUM_LOGO_ICON } from "./logo/coronium-logo.ts";
 
 export const SUBJECT = define_subject({
   id: "SUBJECT-control-municipal",
   name: "Control municipal",
+  icon: CORONIUM_LOGO_ICON,
   version: pkg.version,
   image: `ghcr.io/opus-perpetuus/subject-control-municipal:${pkg.version}`,
   compat: { nox: ">=13.83.0", kit: "^13.0.0" },
